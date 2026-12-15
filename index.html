@@ -11,23 +11,39 @@
 <script src="globe.js"></script>
 </head>
 <body>
-<main>
+<main class="home">
 <nav>
-  <span></span>
+  <span class="brand"><img src="favicon.png" alt="">Peranto</span>
   <span class="langs"><button data-l="en">EN</button><button data-l="ru">RU</button></span>
 </nav>
 
-<header class="hero">
-  <img class="globe" src="globe.jpg" alt="">
+<header class="hero2">
   <h1>Peranto</h1>
-  <p class="tag" lang-only="en">Talk without language barriers</p>
-  <p class="tag" lang-only="ru">Разговор без языкового барьера</p>
+  <img class="globe" src="globe.jpg" alt="">
+  <p class="tag" lang-only="en">A speech translator that works without the internet</p>
+  <p class="tag" lang-only="ru">Переводчик речи, который работает без интернета</p>
+  <a class="store" href="https://apps.apple.com/app/id6844607935"><img lang-only="en" src="badge-en.svg" alt="Download on the App Store" width="162" height="54"><img lang-only="ru" src="badge-ru.svg" alt="Загрузите в App Store" width="162" height="54"></a>
+  <div class="pills" lang-only="en"><span>For iPhone</span><span>34 languages</span><span>All on your device</span></div>
+  <div class="pills" lang-only="ru"><span>Для iPhone</span><span>34 языка</span><span>Всё на устройстве</span></div>
 </header>
 
+<section class="shots" lang-only="en">
+  <figure><img src="shot-en-dialog.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Dialogue<span>Face to face, one screen for two</span></figcaption></figure>
+  <figure><img src="shot-en-listen.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Listen<span>Tours and talks, translated as they go</span></figcaption></figure>
+  <figure><img src="shot-en-lecture.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Lecture<span>The recording and translation are saved</span></figcaption></figure>
+  <figure><img src="shot-en-meeting.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Meeting<span>A transcript with translation, for work</span></figcaption></figure>
+</section>
+<section class="shots" lang-only="ru">
+  <figure><img src="shot-ru-dialog.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Диалог<span>Лицом к лицу, экран на двоих</span></figcaption></figure>
+  <figure><img src="shot-ru-listen.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Слушать<span>Экскурсии и речь вокруг, перевод по ходу</span></figcaption></figure>
+  <figure><img src="shot-ru-lecture.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Лекция<span>Запись и перевод сохраняются</span></figcaption></figure>
+  <figure><img src="shot-ru-meeting.jpg" alt="" loading="lazy" width="414" height="900"><figcaption>Встреча<span>Расшифровка с переводом, для работы</span></figcaption></figure>
+</section>
+
 <section class="features" lang-only="en">
-  <div class="feature"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="0.8" fill="currentColor"/><path d="M3 3l18 18"/></svg></span><b>Works without the internet</b><span>Speech recognition, translation and voice all run on the iPhone. On a plane, abroad, without roaming.</span></div>
+  <div class="feature"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="0.8" fill="currentColor"/><path d="M3 3l18 18"/></svg></span><b>Works without the internet</b><span>Speech recognition, translation and voice all run on your iPhone. On a plane, abroad, without roaming.</span></div>
   <div class="feature"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></span><b>34 languages</b><span>From English and Spanish to Serbian, Thai and Tamil, in any pair.</span></div>
-  <div class="feature"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><b>Private by design</b><span>Sound and text never leave the phone. No account, no analytics, no ads.</span></div>
+  <div class="feature"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><b>Private by design</b><span>Sound and text never leave your iPhone. No account, no analytics, no ads.</span></div>
   <div class="feature"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-6 0"/><path d="M10 9a2 2 0 0 1 4 0"/></svg></span><b>Listen mode</b><span>Lectures, meetings and tours are translated as they go and saved with the recording.</span></div>
 </section>
 <section class="features" lang-only="ru">
@@ -40,11 +56,10 @@
 <div lang-only="en">
   <h2>Questions</h2>
   <div class="faq">
-    <div><h3>Which iPhones are supported?</h3><p>iPhone 15 Pro and newer: the models need at least 8 GB of memory.</p></div>
-    <div><h3>Why is the first launch so long?</h3><p>Peranto downloads its models once (about 4.3 GB, Wi-Fi recommended, 5 GB of free space needed), then prepares speech recognition for your iPhone, which takes 3 to 6 minutes. After that it starts quickly and works without the internet.</p></div>
-    <div><h3>How do I restore a purchase on a new iPhone?</h3><p>Sign in with the same Apple ID and tap Restore Purchases on the purchase screen.</p></div>
-    <div><h3>How do I cancel a subscription?</h3><p>Settings → your name → Subscriptions → Peranto. The one-time Forever purchase has nothing to cancel.</p></div>
-    <div><h3>How do I redeem a code?</h3><p>Open the link you received on your iPhone, or go to App Store → your photo → Redeem Gift Card or Code.</p></div>
+    <details><summary>Which iPhones are supported?</summary><p>iPhone 15 Pro and newer: the models need at least 8 GB of memory.</p></details>
+    <details><summary>Why is the first launch so long?</summary><p>Peranto downloads its models once (about 4.3 GB, Wi-Fi recommended, 5 GB of free space needed), then prepares speech recognition for your iPhone, which takes 3 to 6 minutes. After that it starts quickly and works without the internet.</p></details>
+    <details><summary>How do I restore a purchase on a new iPhone?</summary><p>Sign in with the same Apple ID and tap Restore Purchases on the purchase screen.</p></details>
+    <details><summary>How do I cancel a subscription?</summary><p>Settings → your name → Subscriptions → Peranto. The one-time Forever purchase has nothing to cancel.</p></details>
   </div>
   <h2>Support</h2>
   <p class="contact">Write to <a href="mailto:kostin.ds.pro@gmail.com">kostin.ds.pro@gmail.com</a>. Please mention your iPhone model and iOS version.</p>
@@ -52,11 +67,10 @@
 <div lang-only="ru">
   <h2>Вопросы</h2>
   <div class="faq">
-    <div><h3>Какие iPhone подходят?</h3><p>iPhone 15 Pro и новее: моделям нужно не меньше 8 ГБ памяти.</p></div>
-    <div><h3>Почему первый запуск такой долгий?</h3><p>Peranto один раз скачивает модели (около 4,3 ГБ, лучше по Wi-Fi, нужно 5 ГБ свободного места), затем готовит распознавание речи под ваш iPhone, это 3-6 минут. Дальше приложение запускается быстро и работает без интернета.</p></div>
-    <div><h3>Как восстановить покупку на новом iPhone?</h3><p>Войдите с тем же Apple ID и нажмите «Восстановить покупки» на экране оплаты.</p></div>
-    <div><h3>Как отменить подписку?</h3><p>Настройки → ваше имя → Подписки → Peranto. Разовую покупку «Навсегда» отменять не нужно.</p></div>
-    <div><h3>Как погасить код?</h3><p>Откройте полученную ссылку на iPhone или App Store → ваше фото → «Погасить подарочную карту или код».</p></div>
+    <details><summary>Какие iPhone подходят?</summary><p>iPhone 15 Pro и новее: моделям нужно не меньше 8 ГБ памяти.</p></details>
+    <details><summary>Почему первый запуск такой долгий?</summary><p>Peranto один раз скачивает модели (около 4,3 ГБ, лучше по Wi-Fi, нужно 5 ГБ свободного места), затем готовит распознавание речи под ваш iPhone, это 3-6 минут. Дальше приложение запускается быстро и работает без интернета.</p></details>
+    <details><summary>Как восстановить покупку на новом iPhone?</summary><p>Войдите с тем же Apple ID и нажмите «Восстановить покупки» на экране оплаты.</p></details>
+    <details><summary>Как отменить подписку?</summary><p>Настройки → ваше имя → Подписки → Peranto. Разовую покупку «Навсегда» отменять не нужно.</p></details>
   </div>
   <h2>Поддержка</h2>
   <p class="contact">Пишите на <a href="mailto:kostin.ds.pro@gmail.com">kostin.ds.pro@gmail.com</a>. Укажите, пожалуйста, модель iPhone и версию iOS.</p>
