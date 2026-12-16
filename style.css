@@ -73,9 +73,9 @@ nav .brand img { border-radius: 50%; }
 .hero2 h1 { font-size: 52px; letter-spacing: -0.02em; margin: 0; line-height: 1.1; }
 .hero2 .globe { margin: 8px auto 0; }
 .hero2 .tag { font-size: 21px; margin: 8px 0 22px; max-width: 15em; }
-.store { display: inline-block; line-height: 0; }
+.store { display: inline-block; line-height: 0; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .store:hover { opacity: .85; }
-.store img { height: 54px; width: auto; }
+.store img { height: 54px; width: auto; -webkit-user-drag: none; }
 .pills { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; color: var(--dim); font-size: 14px; margin-top: 16px; }
 .pills span { border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; }
 @media (min-width: 821px) {
