@@ -74,15 +74,19 @@
       ctx.strokeStyle = faded('102,166,242', [[0, l[1]], [0.9, l[1]], [1, 0]]); ctx.lineWidth = r * l[0]; ctx.stroke();
     });
 
-    // land: dots, smaller and dimmer towards the edge
+    // land: dots, lit from the upper left like the ocean, smaller towards the edge
     ctx.beginPath();
     dots.forEach(function (d) {
       var p = project(d[0], d[1], d[2], d[3]);
       if (p[2] <= 0) return;
-      var dr = r * (0.0045 + 0.004 * p[2]);
+      var dr = r * (0.0032 + 0.0058 * p[2]);
       ctx.moveTo(p[0] + dr, p[1]); ctx.arc(p[0], p[1], dr, 0, 2 * Math.PI);
     });
-    ctx.fillStyle = faded('140,217,255', [[0, 1], [0.6, 1], [0.8, 0.78], [0.92, 0.5], [1, 0]]);
+    var light = ctx.createRadialGradient(c - 0.3 * r, c - 0.4 * r, 0, c, c, r);
+    for (var t = 0; t <= 20; t++) {
+      light.addColorStop(t / 20, 'rgba(140,217,255,' + Math.pow(1 - t * t / 400, 0.9).toFixed(3) + ')');
+    }
+    ctx.fillStyle = light;
     ctx.fill();
 
     // cities, and a bubble over each one while it passes the middle of the globe
